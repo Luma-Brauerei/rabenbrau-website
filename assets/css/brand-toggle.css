@@ -31,3 +31,9 @@ body.brand-entering::before{clip-path:circle(150% at 85% 5%);animation:brand-wip
 @media(max-width:760px){.site-header{gap:8px;padding:8px 11px;}.site-header>.brand img{width:36px;height:36px;}.site-header>.brand span{display:none;}.site-header>.header-actions{gap:7px;}.site-header .header-actions .social-links{display:none;}.brand-toggle{width:172px;height:43px;padding:3px;}.brand-toggle-thumb{top:3px;bottom:3px;left:3px;width:calc(50% - 3px);}.brand-toggle-choice{font-size:.65rem;gap:4px;}.brand-toggle-choice img{width:20px;height:20px;}.site-header .header-actions .language-switch{font-size:.68rem;}.site-header .header-actions .language-switch button{padding:6px 2px;}}
 @media(max-width:390px){.brand-toggle{width:148px;}.brand-toggle-choice{font-size:.58rem;}.brand-toggle-choice img{width:17px;height:17px;}.site-header .header-actions .language-switch{gap:0;}.site-header>.brand img{width:32px;height:32px;}}
 @media(prefers-reduced-motion:reduce){.brand-toggle *,body.brand-leaving::after,body.brand-entering::before{animation:none!important;transition:none!important;}}
+
+/* Logo-Fix: keine Beschnittung im Header oder Markenregler */
+.site-header .brand img{object-fit:contain;object-position:center;background:#F7F4ED;padding:4px;border-radius:10px;}
+.brand-toggle .brand-toggle-choice img{object-fit:contain;object-position:center;padding:3px;border-radius:8px;}
+@media(max-width:760px){.site-header .brand img{padding:3px;}.brand-toggle .brand-toggle-choice img{padding:2px;}}
+@media(max-width:390px){.brand-toggle .brand-toggle-choice img{padding:1.5px;}}

@@ -12,3 +12,12 @@ Zwei Marken, zwei Domains, zwei Repositories: Rabenbräu und LUMA nutzen eine ab
 - **Animation:** Animierter Markenregler und Vollbild-Farbwisch beim Wechsel, Rückanimation beim Laden der anderen Domain. Browser können zwischen zwei Ursprüngen einen kurzen Ladewechsel zeigen; kein nativer Same-Origin-View-Transition-Effekt.
 
 Assets der gemeinsamen Brauerei-Betriebsnews stammen von der LUMA-Website und wurden nur als einzelne, passende Bilder übernommen.
+
+
+## Revision: Sortiment, Geschichte und Logos (14.12.2026)
+
+- **Sortiment definitiv:** Nur **Helles** und **Dunkles**. Keine Produktplatzhalter, keine zusätzliche Lager-Karte.
+- **Geschichte DE/EN:** 2004 Gränichen, 2013 Rabenbrau GmbH, 2025 Schliessung, 2026 neue KLG in Aarau Rohr. Die rechtlich eigenständige KLG ist keine formelle gesellschaftsrechtliche Fusion der früheren GmbH.
+- **Logos:** Beschnitt im Header und im Markenregler über `object-fit:contain` und Innenabstand korrigiert.
+- **Website bleibt Vorschau:** `noindex`, keine `CNAME`-Datei, Nameserver nicht wechseln.
+- **Quellen:** https://www.wynentaler-blatt.ch/2026/01/nach-21-jahren-ist-rabenbrau-geschichte.html ; https://www.moneyhouse.ch/en/company/rabenbrau-gmbh-5024491261 ; https://openfirm.ch/de/firma/che427348248-brauereigemeinschaft-rabenbrau-luma-klg/
