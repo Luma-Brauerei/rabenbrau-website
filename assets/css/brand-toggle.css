@@ -37,3 +37,7 @@ body.brand-entering::before{clip-path:circle(150% at 85% 5%);animation:brand-wip
 .brand-toggle .brand-toggle-choice img{object-fit:contain;object-position:center;padding:3px;border-radius:8px;}
 @media(max-width:760px){.site-header .brand img{padding:3px;}.brand-toggle .brand-toggle-choice img{padding:2px;}}
 @media(max-width:390px){.brand-toggle .brand-toggle-choice img{padding:1.5px;}}
+
+/* Vollständig sichtbare Markenlogos in Header und Umschalter */
+.site-header > .brand img {object-fit:contain;object-position:center;padding:3px;background:#F7F4ED;}
+.brand-toggle-choice img {object-fit:contain;object-position:center;padding:2px;border-radius:8px;}
