@@ -1,0 +1,33 @@
+
+/* Rabenbräu: same component geometry as LUMA, a separate palette and brand voice. */
+:root {--bg:#F7F4ED;--bg-soft:#EDE6DA;--card:#FCFAF5;--card-strong:#FFFFFF;--text:#1C1C1C;--muted:#49443E;--green:#78482E;--green-deep:#623621;--yellow:#C99B32;--pink:#B57238;--olive:#8B754B;--primary:#1C1C1C;--border:rgba(28,28,28,.17);--border-strong:rgba(28,28,28,.29);}
+.hero-main{background:var(--bg);min-height:620px;}
+.hero-logo{padding:12px;overflow:hidden;background:#F0E9DD;}
+.hero-logo img{width:100%;height:100%;max-height:520px;object-fit:cover;border-radius:20px;}
+.top-event-section{background:#EDE6DA;}
+.section-dark{background:#1C1C1C;}
+.section-dark .eyebrow{color:#E7B95C;}
+.btn-primary{background:var(--green);border-color:var(--green);color:#FFFFFF;}
+.btn-primary:hover{background:#623621;border-color:#623621;}
+.brewery-build-hero{background:#EDE6DA;}
+.raben-beers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:1180px;margin:32px auto 0;}
+.raben-beer{position:relative;min-height:280px;display:flex;flex-direction:column;justify-content:flex-end;padding:32px;background:#FCFAF5;border:1px solid var(--border);border-radius:22px;box-shadow:var(--shadow-soft);overflow:hidden;}
+.raben-beer::before{content:"";position:absolute;left:32px;top:30px;width:44px;height:5px;background:var(--accent,#C99B32);border-radius:30px;}
+.raben-beer .eyebrow{margin-top:32px;margin-bottom:7px;color:var(--green);}
+.raben-beer h3{font-size:clamp(1.7rem,2.4vw,2.4rem);letter-spacing:-.035em;line-height:1.12;margin:0 0 12px;}
+.raben-beer p{font-size:.94rem;color:var(--muted);line-height:1.55;}
+.raben-beer:nth-child(2){--accent:#D2A23B;}.raben-beer:nth-child(3){--accent:#623621;}
+.raben-history{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;max-width:1180px;margin:28px auto 0;align-items:center;}
+.raben-history img{width:100%;height:370px;object-fit:cover;border-radius:22px;display:block;}
+.raben-history p{margin:0 0 16px;color:var(--muted);}
+.raben-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:1180px;margin:30px auto 0;}
+.raben-gallery figure{background:var(--card);border-radius:16px;overflow:hidden;border:1px solid var(--border);}
+.raben-gallery img{width:100%;height:220px;object-fit:cover;display:block;}
+.raben-gallery figcaption{font-size:.82rem;padding:13px 15px;color:var(--muted);}
+.raben-note{max-width:1180px;margin:24px auto 0;border-left:4px solid var(--yellow);padding:14px 20px;background:var(--bg-soft);color:var(--text);}
+.raben-main-subtitle{max-width:760px;font-size:1.12rem;}
+.raben-legal-extra p{margin-top:12px;line-height:1.75;}
+.raben-legal-extra a{text-decoration:underline;text-underline-offset:3px;}
+.raben-legal-brand{max-width:240px;margin-top:18px;display:block;border-radius:8px;}
+.raben-footer-badge{color:#E7B95C;font-weight:600;}
+@media(max-width:920px){.raben-beers,.raben-gallery{grid-template-columns:1fr;}.raben-history{grid-template-columns:1fr;}.raben-history img{height:300px;}}
