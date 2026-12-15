@@ -1,5 +1,5 @@
 
-/* Rabenbräu: same component geometry as LUMA, a separate palette and brand voice. */
+/* Rabenbrau: same component geometry as LUMA, a separate palette and brand voice. */
 :root {--bg:#F7F4ED;--bg-soft:#EDE6DA;--card:#FCFAF5;--card-strong:#FFFFFF;--text:#1C1C1C;--muted:#49443E;--green:#78482E;--green-deep:#623621;--yellow:#C99B32;--pink:#B57238;--olive:#8B754B;--primary:#1C1C1C;--border:rgba(28,28,28,.17);--border-strong:rgba(28,28,28,.29);}
 .hero-main{background:var(--bg);min-height:620px;}
 .hero-logo{padding:12px;overflow:hidden;background:#F0E9DD;}
@@ -32,7 +32,7 @@
 .raben-footer-badge{color:#E7B95C;font-weight:600;}
 @media(max-width:920px){.raben-beers,.raben-gallery{grid-template-columns:1fr;}.raben-history{grid-template-columns:1fr;}.raben-history img{height:300px;}}
 
-/* Gesichertes Sortiment: genau zwei Rabenbräu-Biere */
+/* Gesichertes Sortiment: genau zwei Rabenbrau-Biere */
 .raben-beers{grid-template-columns:repeat(2,minmax(0,1fr));max-width:980px;margin:32px 0 0;}
 .raben-beer{min-height:234px;}
 .raben-beer:first-child{--accent:#C99B32;}
@@ -46,3 +46,15 @@
 .raben-history-note{max-width:1180px;margin:15px auto 0;color:var(--muted);font-size:.79rem;line-height:1.55;}
 @media(max-width:920px){.raben-beers,.raben-timeline{grid-template-columns:repeat(2,minmax(0,1fr));}.raben-history img{height:300px;}}
 @media(max-width:520px){.raben-beers,.raben-timeline{grid-template-columns:1fr;}.raben-beer{min-height:195px;}}
+
+/* Kontrastkorrektur im dunklen Abschnitt "Bier für euren Anlass".
+   Zuvor kam var(--muted) (#49443E) auf #1C1C1C zum Einsatz. */
+.section-dark{color:#F7F4ED;}
+.section-dark .section-head h2{color:#FFFDF7;}
+.section-dark .section-head p:not(.eyebrow){color:#E4D9C9;}
+.section-dark .section-head .eyebrow{color:#F1C675;}
+.section-dark .cards .card{color:#1C1C1C;background:#FCFAF5;}
+.section-dark .cards .card h3{color:#1C1C1C;}
+.section-dark .cards .card p{color:#49443E;}
+.section-dark .btn-primary{background:#E8BD72;border-color:#E8BD72;color:#241B15;}
+.section-dark .btn-primary:hover,.section-dark .btn-primary:focus-visible{background:#F6D99C;border-color:#F6D99C;color:#1C1C1C;}

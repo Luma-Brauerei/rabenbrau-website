@@ -1,8 +1,8 @@
-# Rabenbräu – neue Website (Vorschau)
+# Rabenbrau – Website
 
-Zwei Marken, zwei Domains, zwei Repositories: Rabenbräu und LUMA nutzen eine abgestimmte Gestaltung und den identischen Markenregler.
+Zwei Marken, zwei Domains, zwei Repositories: Rabenbrau und LUMA nutzen eine abgestimmte Gestaltung und den identischen Markenregler.
 
-- **Noch nicht live:** `noindex,nofollow`, `robots.txt: Disallow: /`, keine `CNAME`-Datei.
+- **Live:** Hosting über Cloudflare Pages (`rabenbraeu.pages.dev`) mit den Domains `rabenbrau.ch` und `www.rabenbrau.ch`.
 - **GitHub Pages Preview:** Branch `main`, Ordner `/ (root)`; Die Ressourcen verwenden relative Pfade, sodass auch die GitHub-Project-Pages-Vorschau unter `/rabenbrau-website/` korrekt laden kann.
 - **Erst zum Go-live:** `CNAME` mit `rabenbrau.ch` anlegen, `noindex,nofollow` entfernen, `robots.txt` auf `User-agent: *\nAllow: /` stellen, die beiden GitHub-Pages-DNS-Varianten kontrollieren, SSL/HTTPS prüfen.
 - **Domaintransfer:** Nameserver bei Hostpoint erst nach E-Mail- und DNSSEC-Prüfung aktualisieren. Der vorherige Cloudflare-Account muss nicht verwaltet werden, wenn der Registrar die Nameserver ändern kann und keine Zone Hold vorliegt.

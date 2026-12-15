@@ -41,3 +41,11 @@ body.brand-entering::before{clip-path:circle(150% at 85% 5%);animation:brand-wip
 /* Vollständig sichtbare Markenlogos in Header und Umschalter */
 .site-header > .brand img {object-fit:contain;object-position:center;padding:3px;background:#F7F4ED;}
 .brand-toggle-choice img {object-fit:contain;object-position:center;padding:2px;border-radius:8px;}
+
+/* Kontrast: Beide Marken sind im Header-Regler auch ohne Hover lesbar. */
+.brand-toggle{background:#242321;border-color:rgba(247,244,237,.42);}
+.brand-toggle-choice{color:#EAE5DA;text-shadow:0 1px 2px rgba(0,0,0,.20);}
+.brand-toggle-choice.is-current,.brand-toggle-choice[aria-current="page"]{color:#FFFFFF;text-shadow:0 1px 3px rgba(0,0,0,.32);}
+.brand-toggle-choice:not(.is-current):not([aria-current="page"]) img{filter:grayscale(1) contrast(1.14);opacity:.72;}
+.site-header .header-actions .language-switch button{color:#F0ECE3;}
+.site-header .header-actions .language-switch button[aria-pressed="true"]{color:#FAD57F;}
