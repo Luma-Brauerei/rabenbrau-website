@@ -1,0 +1,9 @@
+# Dauerhafte Weiterleitungen von relevanten URLs der frueheren Rabenbrau-Website.
+# Nur Inhalte mit einer thematisch passenden neuen Zielseite weiterleiten.
+# Nicht mehr vorhandene Inhalte erhalten dank /404.html einen HTTP-404-Status.
+/rabenbrau/ /#geschichte 301
+/rabenbrau /#geschichte 301
+/kontakt/ /#kontakt 301
+/kontakt /#kontakt 301
+/rabenbrau/verkauf/ /#feste 301
+/rabenbrau/verkauf /#feste 301
