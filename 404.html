@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,follow">
+  <meta name="description" content="Diese Seite ist nicht mehr verfügbar. Entdecke die aktuelle Rabenbrau-Website.">
+  <title>Seite nicht gefunden | Rabenbrau</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+  <style>
+    :root {
+      --bg: #F7F4ED;
+      --panel: #FCFAF5;
+      --text: #1C1C1C;
+      --muted: #49443E;
+      --brown: #78482E;
+      --brown-dark: #623621;
+      --gold: #C99B32;
+    }
+    * { box-sizing: border-box; }
+    html { color-scheme: light; }
+    body { min-height: 100vh; margin: 0; display: flex; flex-direction: column; background: var(--bg); color: var(--text); font: 16px/1.6 Arial, Helvetica, sans-serif; }
+    a { color: inherit; }
+    .site-header { min-height: 76px; padding: 14px clamp(18px, 5vw, 72px); display: flex; justify-content: space-between; align-items: center; gap: 20px; background: #1C1C1C; color: #F7F4ED; }
+    .brand { display: flex; gap: 12px; align-items: center; text-decoration: none; font-weight: 900; font-size: 1.1rem; letter-spacing: .02em; }
+    .brand img { width: 42px; height: 42px; object-fit: contain; padding: 3px; background: #F7F4ED; border-radius: 10px; }
+    .header-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 22px; }
+    .header-nav a { color: #EAE5DA; text-decoration: none; font-weight: 700; font-size: .9rem; }
+    .header-nav a:hover, .header-nav a:focus-visible { color: #F8D47F; }
+    main { width: 100%; flex: 1; display: grid; place-items: center; padding: clamp(42px, 9vw, 96px) 22px; background: radial-gradient(circle at 15% 20%, rgba(120,72,46,.08), transparent 35%), var(--bg); }
+    .error-panel { width: min(100%, 780px); padding: clamp(28px, 6vw, 70px); background: var(--panel); border: 1px solid rgba(28,28,28,.14); border-radius: 26px; box-shadow: 0 18px 42px rgba(28,28,28,.07); }
+    .eyebrow { margin: 0 0 16px; color: var(--brown); text-transform: uppercase; letter-spacing: .14em; font-weight: 900; font-size: .83rem; }
+    h1 { margin: 0 0 22px; font-size: clamp(2.2rem, 7vw, 4.4rem); line-height: 1.06; letter-spacing: -.055em; }
+    .lead { margin: 0 0 28px; max-width: 560px; color: var(--muted); font-size: 1.1rem; }
+    .buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 11px 22px; border-radius: 999px; border: 1px solid rgba(28,28,28,.24); text-decoration: none; font-weight: 800; }
+    .button-primary { background: var(--brown); border-color: var(--brown); color: #fff; }
+    .button-primary:hover, .button-primary:focus-visible { background: var(--brown-dark); border-color: var(--brown-dark); }
+    .button-secondary { background: #fff; }
+    .button-secondary:hover, .button-secondary:focus-visible { background: #EDE6DA; }
+    .en { margin: 30px 0 0; padding-top: 18px; border-top: 1px solid rgba(28,28,28,.12); color: var(--muted); font-size: .92rem; }
+    footer { padding: 20px 24px; text-align: center; background: #1C1C1C; color: #EAE5DA; font-size: .83rem; }
+    a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+    @media(max-width: 640px) { .site-header { align-items: flex-start; flex-direction: column; } .header-nav { justify-content: flex-start; gap: 14px; } }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Rabenbrau – zur Startseite">
+      <img src="/assets/images/branding/rabenbraeu-logo.webp" alt="">
+      <span>Rabenbrau</span>
+    </a>
+    <nav class="header-nav" aria-label="Navigation">
+      <a href="/#biere">Unsere Biere</a>
+      <a href="/#geschichte">Geschichte</a>
+      <a href="/#kontakt">Kontakt</a>
+      <a href="https://luma-brauerei.ch/">LUMA</a>
+    </nav>
+  </header>
+  <main>
+    <section class="error-panel" aria-labelledby="error-title">
+      <p class="eyebrow">Fehler 404 · Seite nicht gefunden</p>
+      <h1 id="error-title">Hier ist leider kein Bier mehr.</h1>
+      <p class="lead">Diese Adresse gehört zu unserer früheren Website oder existiert nicht mehr. Auf unserer aktuellen Website findest du alle Informationen zu Rabenbrau, unseren Bieren und der Brauereigemeinschaft mit LUMA.</p>
+      <div class="buttons">
+        <a class="button button-primary" href="/">Zur Startseite</a>
+        <a class="button button-secondary" href="/#kontakt">Kontakt aufnehmen</a>
+      </div>
+      <p class="en" lang="en">Page not found. This link may point to our former website. Visit our <a href="/">current homepage</a> for the latest information.</p>
+    </section>
+  </main>
+  <footer>© 2026 Brauereigemeinschaft Rabenbräu &amp; LUMA KLG · Aarau</footer>
+</body>
+</html>
